@@ -460,7 +460,3 @@ It is measured by the **persistence of her result**.
 ---
 **Prepared June 17, 2026.**
 **ERI Labs · Historical Systems Series · Field Notes.**
-**For Wu. For Meitner. For Franklin. For Bell Burnell. For every woman who was erased.**
-
----
-**📌 Repository:** [THE-PARITY-EXPERIMENT-AND-THE-POLITICS-OF-RECOGNITION](https://github.com/ericrenone/THE-PARITY-EXPERIMENT-AND-THE-POLITICS-OF-
